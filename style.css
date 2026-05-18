@@ -1,0 +1,191 @@
+:root {
+  --bg: #111;
+  --panel: #1a1a1a;
+  --pad: #333;
+  --accent: #ff5a00;
+  --text: #f5f5f5;
+  --muted: #888;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  font-family: sans-serif;
+}
+
+/* Drum Machine */
+#drum-machine {
+  width: 360px;
+  background: var(--panel);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Header */
+.machine-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.brand {
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.model-tag {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Display */
+#display {
+  background: #000;
+  color: #0f0;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Pad Grid */
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* Pads */
+.drum-pad {
+  height: 90px;
+  border: none;
+  border-radius: 8px;
+  background: var(--pad);
+  color: var(--text);
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+.drum-pad:hover {
+  background: #444;
+}
+
+.drum-pad:active,
+.drum-pad.active {
+  background: var(--accent);
+  transform: scale(0.95);
+}
+
+/* Footer */
+.machine-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}:root {
+  --bg: #111;
+  --panel: #1a1a1a;
+  --pad: #333;
+  --accent: #ff5a00;
+  --text: #f5f5f5;
+  --muted: #888;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  font-family: sans-serif;
+}
+
+/* Drum Machine */
+#drum-machine {
+  width: 360px;
+  background: var(--panel);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Header */
+.machine-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.brand {
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.model-tag {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Display */
+#display {
+  background: #000;
+  color: #0f0;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Pad Grid */
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+/* Pads */
+.drum-pad {
+  height: 90px;
+  border: none;
+  border-radius: 8px;
+  background: var(--pad);
+  color: var(--text);
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.1s;
+}
+
+.drum-pad:hover {
+  background: #444;
+}
+
+.drum-pad:active,
+.drum-pad.active {
+  background: var(--accent);
+  transform: scale(0.95);
+}
+
+/* Footer */
+.machine-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+}

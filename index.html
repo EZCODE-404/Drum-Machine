@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BEAT BOX — Drum Machine</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link href="styles.css"></link>
+</head>
+<body>
+
+<div id="drum-machine">
+  <div class="machine-header">
+    <div class="brand">BEAT<span>BOX</span></div>
+    <div class="model-tag">MODEL BX-9<br>DRUM MACHINE</div>
+  </div>
+
+  <div class="display-wrap">
+    <div class="display-led"></div>
+    <p id="display">— READY —</p>
+  </div>
+
+  <div id="pad-bank">
+    <button class="drum-pad" id="Heater-1" data-name="Heater 1" onclick="triggerPad(this)">
+      <audio class="clip" id="Q" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-1.mp3"></audio>
+      <div class="pad-dot"></div>
+      Q
+    </button>
+    <button class="drum-pad" id="Heater-2" data-name="Heater 2" onclick="triggerPad(this)">
+      <audio class="clip" id="W" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-2.mp3"></audio>
+      <div class="pad-dot"></div>
+      W
+    </button>
+    <button class="drum-pad" id="Heater-3" data-name="Heater 3" onclick="triggerPad(this)">
+      <audio class="clip" id="E" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-3.mp3"></audio>
+      <div class="pad-dot"></div>
+      E
+    </button>
+    <button class="drum-pad" id="Heater-4" data-name="Heater 4" onclick="triggerPad(this)">
+      <audio class="clip" id="A" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-4_1.mp3"></audio>
+      <div class="pad-dot"></div>
+      A
+    </button>
+    <button class="drum-pad" id="Clap" data-name="Clap" onclick="triggerPad(this)">
+      <audio class="clip" id="S" src="https://cdn.freecodecamp.org/curriculum/drum/Heater-6.mp3"></audio>
+      <div class="pad-dot"></div>
+      S
+    </button>
+    <button class="drum-pad" id="Open-HH" data-name="Open HH" onclick="triggerPad(this)">
+      <audio class="clip" id="D" src="https://cdn.freecodecamp.org/curriculum/drum/Dsc_Oh.mp3"></audio>
+      <div class="pad-dot"></div>
+      D
+    </button>
+    <button class="drum-pad" id="Kick-n-Hat" data-name="Kick-n-Hat" onclick="triggerPad(this)">
+      <audio class="clip" id="Z" src="https://cdn.freecodecamp.org/curriculum/drum/Kick_n_Hat.mp3"></audio>
+      <div class="pad-dot"></div>
+      Z
+    </button>
+    <button class="drum-pad" id="Kick" data-name="Kick" onclick="triggerPad(this)">
+      <audio class="clip" id="X" src="https://cdn.freecodecamp.org/curriculum/drum/RP4_KICK_1.mp3"></audio>
+      <div class="pad-dot"></div>
+      X
+    </button>
+    <button class="drum-pad" id="Closed-HH" data-name="Closed HH" onclick="triggerPad(this)">
+      <audio class="clip" id="C" src="https://cdn.freecodecamp.org/curriculum/drum/Cev_H2.mp3"></audio>
+      <div class="pad-dot"></div>
+      C
+    </button>
+  </div>
+
+  <div class="machine-footer">
+    <span>Keyboard enabled</span>
+    <div class="footer-keys">
+      <span class="key-chip">Q</span><span class="key-chip">W</span><span class="key-chip">E</span>
+      <span class="key-chip">A</span><span class="key-chip">S</span><span class="key-chip">D</span>
+      <span class="key-chip">Z</span><span class="key-chip">X</span><span class="key-chip">C</span>
+    </div>
+  </div>
+</div>
+</body>
+<script src="script.js"></script>
+</html>
